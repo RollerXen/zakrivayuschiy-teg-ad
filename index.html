@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Закрывающий тег</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/animations.css" />
+  </head>
+  <body class="page">
+    <header class="masthead column">
+      <p class="masthead__code">&lt;/HTML&gt;</p>
+      <h1 class="masthead__caption">ЗАКРЫВАЮЩИЙ ТЕГ</h1>
+    </header>
+    <main class="feed">
+      <section class="notes column" aria-label="Заметки о пути в вёрстке">
+        <article class="note">
+          <div class="note__media">
+            <img
+              class="note__photo note__photo--dawn"
+              src="./images/card-1.jpg"
+              alt="Рабочий стол у окна на рассвете"
+              width="700"
+              height="525"
+            />
+            <span class="note__tag">старт</span>
+          </div>
+          <div class="note__body">
+            <p class="note__text">
+              Сначала было просто любопытно, как из строк текста получается
+              страница. Первый файл, первая вложенная папка и первое робкое
+              «получилось!».
+            </p>
+            <div class="note__footer">
+              <button class="card__icon-button" type="button" aria-label="Нравится">
+                <svg class="like-icon" viewBox="0 0 36 34" aria-hidden="true">
+                  <g class="heart">
+                    <path
+                      class="contour"
+                      fill-rule="evenodd"
+                      d="M18 31.5C18 31.5 3 22.5 3 11.5C3 6.8 6.7 3 11.2 3C14 3 16.6 4.5 18 6.8C19.4 4.5 22 3 24.8 3C29.3 3 33 6.8 33 11.5C33 22.5 18 31.5 18 31.5ZM18 27.2C16 25.8 7 19.5 7 11.8C7 8.9 9.2 6.8 11.8 6.8C14 6.8 16.3 8.3 18 11.2C19.7 8.3 22 6.8 24.2 6.8C26.8 6.8 29 8.9 29 11.8C29 19.5 20 25.8 18 27.2Z"
+                    />
+                    <path
+                      class="main-body"
+                      d="M18 28.5C16.5 27.2 8 21 8 12.3C8 9.6 10.1 7.6 12.5 7.6C14.5 7.6 16.5 9 18 11.6C19.5 9 21.5 7.6 23.5 7.6C25.9 7.6 28 9.6 28 12.3C28 21 19.5 27.2 18 28.5Z"
+                    />
+                    <path
+                      class="core"
+                      d="M18 25.6C17 24.6 10.5 19.8 10.5 13.2C10.5 11.2 12 9.6 13.9 9.6C15.4 9.6 16.9 10.7 18 12.8C19.1 10.7 20.6 9.6 22.1 9.6C24 9.6 25.5 11.2 25.5 13.2C25.5 19.8 19 24.6 18 25.6Z"
+                    />
+                  </g>
+                  <g class="sparks">
+                    <line x1="18" y1="0.5" x2="18" y2="4" />
+                    <line x1="5.5" y1="4" x2="8" y2="6.5" />
+                    <line x1="30.5" y1="4" x2="28" y2="6.5" />
+                    <line x1="1" y1="15" x2="4.5" y2="15" />
+                    <line x1="34.5" y1="15" x2="31" y2="15" />
+                  </g>
+                </svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note">
+          <div class="note__media">
+            <img
+              class="note__photo note__photo--code"
+              src="./images/card-2.jpg"
+              alt="Тёмный экран с подсвеченным кодом"
+              width="700"
+              height="525"
+              loading="lazy"
+            />
+            <span class="note__tag">разметка</span>
+          </div>
+          <div class="note__body">
+            <p class="note__text">
+              Каждый тег оказался кирпичиком, а вложенность — чертежом будущей
+              страницы. Ошибки в закрывающих скобках научили проверять всё
+              дважды.
+            </p>
+            <div class="note__footer">
+              <button class="card__icon-button" type="button" aria-label="Нравится">
+                <svg class="like-icon" viewBox="0 0 36 34" aria-hidden="true">
+                  <g class="heart">
+                    <path
+                      class="contour"
+                      fill-rule="evenodd"
+                      d="M18 31.5C18 31.5 3 22.5 3 11.5C3 6.8 6.7 3 11.2 3C14 3 16.6 4.5 18 6.8C19.4 4.5 22 3 24.8 3C29.3 3 33 6.8 33 11.5C33 22.5 18 31.5 18 31.5ZM18 27.2C16 25.8 7 19.5 7 11.8C7 8.9 9.2 6.8 11.8 6.8C14 6.8 16.3 8.3 18 11.2C19.7 8.3 22 6.8 24.2 6.8C26.8 6.8 29 8.9 29 11.8C29 19.5 20 25.8 18 27.2Z"
+                    />
+                    <path
+                      class="main-body"
+                      d="M18 28.5C16.5 27.2 8 21 8 12.3C8 9.6 10.1 7.6 12.5 7.6C14.5 7.6 16.5 9 18 11.6C19.5 9 21.5 7.6 23.5 7.6C25.9 7.6 28 9.6 28 12.3C28 21 19.5 27.2 18 28.5Z"
+                    />
+                    <path
+                      class="core"
+                      d="M18 25.6C17 24.6 10.5 19.8 10.5 13.2C10.5 11.2 12 9.6 13.9 9.6C15.4 9.6 16.9 10.7 18 12.8C19.1 10.7 20.6 9.6 22.1 9.6C24 9.6 25.5 11.2 25.5 13.2C25.5 19.8 19 24.6 18 25.6Z"
+                    />
+                  </g>
+                  <g class="sparks">
+                    <line x1="18" y1="0.5" x2="18" y2="4" />
+                    <line x1="5.5" y1="4" x2="8" y2="6.5" />
+                    <line x1="30.5" y1="4" x2="28" y2="6.5" />
+                    <line x1="1" y1="15" x2="4.5" y2="15" />
+                    <line x1="34.5" y1="15" x2="31" y2="15" />
+                  </g>
+                </svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note">
+          <div class="note__media">
+            <img
+              class="note__photo note__photo--layout"
+              src="./images/card-3.jpg"
+              alt="Сетка из цветных блоков будущей страницы"
+              width="700"
+              height="525"
+              loading="lazy"
+            />
+            <span class="note__tag">структура</span>
+          </div>
+          <div class="note__body">
+            <p class="note__text">
+              Семантика разложила содержимое по полочкам: шапка, основная часть,
+              подвал. Страница стала понятной не только браузеру, но и тому, кто
+              откроет её код.
+            </p>
+            <div class="note__footer">
+              <button class="card__icon-button" type="button" aria-label="Нравится">
+                <svg class="like-icon" viewBox="0 0 36 34" aria-hidden="true">
+                  <g class="heart">
+                    <path
+                      class="contour"
+                      fill-rule="evenodd"
+                      d="M18 31.5C18 31.5 3 22.5 3 11.5C3 6.8 6.7 3 11.2 3C14 3 16.6 4.5 18 6.8C19.4 4.5 22 3 24.8 3C29.3 3 33 6.8 33 11.5C33 22.5 18 31.5 18 31.5ZM18 27.2C16 25.8 7 19.5 7 11.8C7 8.9 9.2 6.8 11.8 6.8C14 6.8 16.3 8.3 18 11.2C19.7 8.3 22 6.8 24.2 6.8C26.8 6.8 29 8.9 29 11.8C29 19.5 20 25.8 18 27.2Z"
+                    />
+                    <path
+                      class="main-body"
+                      d="M18 28.5C16.5 27.2 8 21 8 12.3C8 9.6 10.1 7.6 12.5 7.6C14.5 7.6 16.5 9 18 11.6C19.5 9 21.5 7.6 23.5 7.6C25.9 7.6 28 9.6 28 12.3C28 21 19.5 27.2 18 28.5Z"
+                    />
+                    <path
+                      class="core"
+                      d="M18 25.6C17 24.6 10.5 19.8 10.5 13.2C10.5 11.2 12 9.6 13.9 9.6C15.4 9.6 16.9 10.7 18 12.8C19.1 10.7 20.6 9.6 22.1 9.6C24 9.6 25.5 11.2 25.5 13.2C25.5 19.8 19 24.6 18 25.6Z"
+                    />
+                  </g>
+                  <g class="sparks">
+                    <line x1="18" y1="0.5" x2="18" y2="4" />
+                    <line x1="5.5" y1="4" x2="8" y2="6.5" />
+                    <line x1="30.5" y1="4" x2="28" y2="6.5" />
+                    <line x1="1" y1="15" x2="4.5" y2="15" />
+                    <line x1="34.5" y1="15" x2="31" y2="15" />
+                  </g>
+                </svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note">
+          <div class="note__media">
+            <img
+              class="note__photo note__photo--contrast"
+              src="./images/card-4.jpg"
+              alt="Крупные контрастные элементы интерфейса"
+              width="700"
+              height="525"
+              loading="lazy"
+            />
+            <span class="note__tag">доступность</span>
+          </div>
+          <div class="note__body">
+            <p class="note__text">
+              Доступность научила думать о тех, кто откроет сайт с клавиатурой
+              или программой чтения с экрана. Alt-тексты, фокус и контраст
+              перестали быть формальностью.
+            </p>
+            <div class="note__footer">
+              <button class="card__icon-button" type="button" aria-label="Нравится">
+                <svg class="like-icon" viewBox="0 0 36 34" aria-hidden="true">
+                  <g class="heart">
+                    <path
+                      class="contour"
+                      fill-rule="evenodd"
+                      d="M18 31.5C18 31.5 3 22.5 3 11.5C3 6.8 6.7 3 11.2 3C14 3 16.6 4.5 18 6.8C19.4 4.5 22 3 24.8 3C29.3 3 33 6.8 33 11.5C33 22.5 18 31.5 18 31.5ZM18 27.2C16 25.8 7 19.5 7 11.8C7 8.9 9.2 6.8 11.8 6.8C14 6.8 16.3 8.3 18 11.2C19.7 8.3 22 6.8 24.2 6.8C26.8 6.8 29 8.9 29 11.8C29 19.5 20 25.8 18 27.2Z"
+                    />
+                    <path
+                      class="main-body"
+                      d="M18 28.5C16.5 27.2 8 21 8 12.3C8 9.6 10.1 7.6 12.5 7.6C14.5 7.6 16.5 9 18 11.6C19.5 9 21.5 7.6 23.5 7.6C25.9 7.6 28 9.6 28 12.3C28 21 19.5 27.2 18 28.5Z"
+                    />
+                    <path
+                      class="core"
+                      d="M18 25.6C17 24.6 10.5 19.8 10.5 13.2C10.5 11.2 12 9.6 13.9 9.6C15.4 9.6 16.9 10.7 18 12.8C19.1 10.7 20.6 9.6 22.1 9.6C24 9.6 25.5 11.2 25.5 13.2C25.5 19.8 19 24.6 18 25.6Z"
+                    />
+                  </g>
+                  <g class="sparks">
+                    <line x1="18" y1="0.5" x2="18" y2="4" />
+                    <line x1="5.5" y1="4" x2="8" y2="6.5" />
+                    <line x1="30.5" y1="4" x2="28" y2="6.5" />
+                    <line x1="1" y1="15" x2="4.5" y2="15" />
+                    <line x1="34.5" y1="15" x2="31" y2="15" />
+                  </g>
+                </svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note">
+          <div class="note__media">
+            <img
+              class="note__photo note__photo--grid"
+              src="./images/card-5.jpg"
+              alt="Несколько экранов с адаптивной раскладкой"
+              width="700"
+              height="525"
+              loading="lazy"
+            />
+            <span class="note__tag">адаптивность</span>
+          </div>
+          <div class="note__body">
+            <p class="note__text">
+              Медиазапросы и гибкие сетки показали, что один макет способен
+              удобно выглядеть и на телефоне, и на широком мониторе. Главное —
+              заранее продумать промежутки.
+            </p>
+            <div class="note__footer">
+              <button class="card__icon-button" type="button" aria-label="Нравится">
+                <svg class="like-icon" viewBox="0 0 36 34" aria-hidden="true">
+                  <g class="heart">
+                    <path
+                      class="contour"
+                      fill-rule="evenodd"
+                      d="M18 31.5C18 31.5 3 22.5 3 11.5C3 6.8 6.7 3 11.2 3C14 3 16.6 4.5 18 6.8C19.4 4.5 22 3 24.8 3C29.3 3 33 6.8 33 11.5C33 22.5 18 31.5 18 31.5ZM18 27.2C16 25.8 7 19.5 7 11.8C7 8.9 9.2 6.8 11.8 6.8C14 6.8 16.3 8.3 18 11.2C19.7 8.3 22 6.8 24.2 6.8C26.8 6.8 29 8.9 29 11.8C29 19.5 20 25.8 18 27.2Z"
+                    />
+                    <path
+                      class="main-body"
+                      d="M18 28.5C16.5 27.2 8 21 8 12.3C8 9.6 10.1 7.6 12.5 7.6C14.5 7.6 16.5 9 18 11.6C19.5 9 21.5 7.6 23.5 7.6C25.9 7.6 28 9.6 28 12.3C28 21 19.5 27.2 18 28.5Z"
+                    />
+                    <path
+                      class="core"
+                      d="M18 25.6C17 24.6 10.5 19.8 10.5 13.2C10.5 11.2 12 9.6 13.9 9.6C15.4 9.6 16.9 10.7 18 12.8C19.1 10.7 20.6 9.6 22.1 9.6C24 9.6 25.5 11.2 25.5 13.2C25.5 19.8 19 24.6 18 25.6Z"
+                    />
+                  </g>
+                  <g class="sparks">
+                    <line x1="18" y1="0.5" x2="18" y2="4" />
+                    <line x1="5.5" y1="4" x2="8" y2="6.5" />
+                    <line x1="30.5" y1="4" x2="28" y2="6.5" />
+                    <line x1="1" y1="15" x2="4.5" y2="15" />
+                    <line x1="34.5" y1="15" x2="31" y2="15" />
+                  </g>
+                </svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note">
+          <div class="note__media">
+            <img
+              class="note__photo note__photo--neon"
+              src="./images/card-6.jpg"
+              alt="Яркие неоновые градиенты и узоры"
+              width="700"
+              height="525"
+              loading="lazy"
+            />
+            <span class="note__tag">декор</span>
+          </div>
+          <div class="note__body">
+            <p class="note__text">
+              Тени, градиенты и плавные переходы добавили странице настроение.
+              Анимации сделали интерфейс живее, но важно было вовремя
+              остановиться и не перегрузить детали.
+            </p>
+            <div class="note__footer">
+              <button class="card__icon-button" type="button" aria-label="Нравится">
+                <svg class="like-icon" viewBox="0 0 36 34" aria-hidden="true">
+                  <g class="heart">
+                    <path
+                      class="contour"
+                      fill-rule="evenodd"
+                      d="M18 31.5C18 31.5 3 22.5 3 11.5C3 6.8 6.7 3 11.2 3C14 3 16.6 4.5 18 6.8C19.4 4.5 22 3 24.8 3C29.3 3 33 6.8 33 11.5C33 22.5 18 31.5 18 31.5ZM18 27.2C16 25.8 7 19.5 7 11.8C7 8.9 9.2 6.8 11.8 6.8C14 6.8 16.3 8.3 18 11.2C19.7 8.3 22 6.8 24.2 6.8C26.8 6.8 29 8.9 29 11.8C29 19.5 20 25.8 18 27.2Z"
+                    />
+                    <path
+                      class="main-body"
+                      d="M18 28.5C16.5 27.2 8 21 8 12.3C8 9.6 10.1 7.6 12.5 7.6C14.5 7.6 16.5 9 18 11.6C19.5 9 21.5 7.6 23.5 7.6C25.9 7.6 28 9.6 28 12.3C28 21 19.5 27.2 18 28.5Z"
+                    />
+                    <path
+                      class="core"
+                      d="M18 25.6C17 24.6 10.5 19.8 10.5 13.2C10.5 11.2 12 9.6 13.9 9.6C15.4 9.6 16.9 10.7 18 12.8C19.1 10.7 20.6 9.6 22.1 9.6C24 9.6 25.5 11.2 25.5 13.2C25.5 19.8 19 24.6 18 25.6Z"
+                    />
+                  </g>
+                  <g class="sparks">
+                    <line x1="18" y1="0.5" x2="18" y2="4" />
+                    <line x1="5.5" y1="4" x2="8" y2="6.5" />
+                    <line x1="30.5" y1="4" x2="28" y2="6.5" />
+                    <line x1="1" y1="15" x2="4.5" y2="15" />
+                    <line x1="34.5" y1="15" x2="31" y2="15" />
+                  </g>
+                </svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note">
+          <div class="note__media">
+            <img
+              class="note__photo note__photo--script"
+              src="./images/card-7.jpg"
+              alt="Ночной город, освещённый огнями"
+              width="700"
+              height="525"
+              loading="lazy"
+            />
+            <span class="note__tag">скрипты</span>
+          </div>
+          <div class="note__body">
+            <p class="note__text">
+              JavaScript превратил статичные блоки в отзывчивый интерфейс.
+              События, условия и небольшие функции — и вот страница уже
+              реагирует на каждое действие.
+            </p>
+            <div class="note__footer">
+              <button class="card__icon-button" type="button" aria-label="Нравится">
+                <svg class="like-icon" viewBox="0 0 36 34" aria-hidden="true">
+                  <g class="heart">
+                    <path
+                      class="contour"
+                      fill-rule="evenodd"
+                      d="M18 31.5C18 31.5 3 22.5 3 11.5C3 6.8 6.7 3 11.2 3C14 3 16.6 4.5 18 6.8C19.4 4.5 22 3 24.8 3C29.3 3 33 6.8 33 11.5C33 22.5 18 31.5 18 31.5ZM18 27.2C16 25.8 7 19.5 7 11.8C7 8.9 9.2 6.8 11.8 6.8C14 6.8 16.3 8.3 18 11.2C19.7 8.3 22 6.8 24.2 6.8C26.8 6.8 29 8.9 29 11.8C29 19.5 20 25.8 18 27.2Z"
+                    />
+                    <path
+                      class="main-body"
+                      d="M18 28.5C16.5 27.2 8 21 8 12.3C8 9.6 10.1 7.6 12.5 7.6C14.5 7.6 16.5 9 18 11.6C19.5 9 21.5 7.6 23.5 7.6C25.9 7.6 28 9.6 28 12.3C28 21 19.5 27.2 18 28.5Z"
+                    />
+                    <path
+                      class="core"
+                      d="M18 25.6C17 24.6 10.5 19.8 10.5 13.2C10.5 11.2 12 9.6 13.9 9.6C15.4 9.6 16.9 10.7 18 12.8C19.1 10.7 20.6 9.6 22.1 9.6C24 9.6 25.5 11.2 25.5 13.2C25.5 19.8 19 24.6 18 25.6Z"
+                    />
+                  </g>
+                  <g class="sparks">
+                    <line x1="18" y1="0.5" x2="18" y2="4" />
+                    <line x1="5.5" y1="4" x2="8" y2="6.5" />
+                    <line x1="30.5" y1="4" x2="28" y2="6.5" />
+                    <line x1="1" y1="15" x2="4.5" y2="15" />
+                    <line x1="34.5" y1="15" x2="31" y2="15" />
+                  </g>
+                </svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note">
+          <div class="note__media">
+            <img
+              class="note__photo note__photo--finish"
+              src="./images/card-8.jpg"
+              alt="Дорога к рассвету среди пиксельных гор"
+              width="700"
+              height="525"
+              loading="lazy"
+            />
+            <span class="note__tag">финал</span>
+          </div>
+          <div class="note__body">
+            <p class="note__text">
+              Путь получился насыщенным: каждый проект добавлял уверенности.
+              Спасибо курсу за практику, а себе — за терпение. Закрывающий тег
+              поставлен, но впереди ещё много интересных страниц.
+            </p>
+            <div class="note__footer">
+              <button class="card__icon-button" type="button" aria-label="Нравится">
+                <svg class="like-icon" viewBox="0 0 36 34" aria-hidden="true">
+                  <g class="heart">
+                    <path
+                      class="contour"
+                      fill-rule="evenodd"
+                      d="M18 31.5C18 31.5 3 22.5 3 11.5C3 6.8 6.7 3 11.2 3C14 3 16.6 4.5 18 6.8C19.4 4.5 22 3 24.8 3C29.3 3 33 6.8 33 11.5C33 22.5 18 31.5 18 31.5ZM18 27.2C16 25.8 7 19.5 7 11.8C7 8.9 9.2 6.8 11.8 6.8C14 6.8 16.3 8.3 18 11.2C19.7 8.3 22 6.8 24.2 6.8C26.8 6.8 29 8.9 29 11.8C29 19.5 20 25.8 18 27.2Z"
+                    />
+                    <path
+                      class="main-body"
+                      d="M18 28.5C16.5 27.2 8 21 8 12.3C8 9.6 10.1 7.6 12.5 7.6C14.5 7.6 16.5 9 18 11.6C19.5 9 21.5 7.6 23.5 7.6C25.9 7.6 28 9.6 28 12.3C28 21 19.5 27.2 18 28.5Z"
+                    />
+                    <path
+                      class="core"
+                      d="M18 25.6C17 24.6 10.5 19.8 10.5 13.2C10.5 11.2 12 9.6 13.9 9.6C15.4 9.6 16.9 10.7 18 12.8C19.1 10.7 20.6 9.6 22.1 9.6C24 9.6 25.5 11.2 25.5 13.2C25.5 19.8 19 24.6 18 25.6Z"
+                    />
+                  </g>
+                  <g class="sparks">
+                    <line x1="18" y1="0.5" x2="18" y2="4" />
+                    <line x1="5.5" y1="4" x2="8" y2="6.5" />
+                    <line x1="30.5" y1="4" x2="28" y2="6.5" />
+                    <line x1="1" y1="15" x2="4.5" y2="15" />
+                    <line x1="34.5" y1="15" x2="31" y2="15" />
+                  </g>
+                </svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+      <button class="save-button button" type="button">
+        <svg class="button__icon" viewBox="0 0 21 21" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog class="dialog" aria-labelledby="dialog-title">
+      <div class="dialog__content">
+        <svg class="dialog__icon" viewBox="0 0 21 21" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <div>
+          <h2 class="dialog__title" id="dialog-title">Готово!</h2>
+          <p class="dialog__description">
+            Воспоминание о курсе записано на дискету.
+          </p>
+        </div>
+      </div>
+      <button class="dialog__button button" type="button">
+        <span class="button__text">ОК</span>
+      </button>
+    </dialog>
+    <script src="./scripts/like.js"></script>
+  </body>
+</html>

@@ -1,0 +1,100 @@
+/* Анимации сердечка и искр */
+
+.contour {
+  fill: var(--outline-color);
+  transition: fill 0.12s linear;
+}
+
+.main-body {
+  fill: transparent;
+  transition: fill 0.32s linear;
+}
+
+.core {
+  fill: transparent;
+  transition: fill 0.32s linear 0.04s;
+}
+
+.sparks {
+  fill: var(--accent-color);
+  stroke: var(--accent-color);
+  stroke-width: 2px;
+  stroke-linecap: round;
+  opacity: 0;
+}
+
+.heart {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.like-icon:hover .core {
+  fill: var(--accent-color);
+  transition: fill 0.3s linear 0s;
+}
+
+.like-icon:hover .main-body {
+  fill: var(--accent-color);
+  transition: fill 0.3s linear 0.06s;
+}
+
+.like-icon:active .core {
+  fill: var(--accent-color);
+  transition: fill 0.3s linear 0s;
+}
+
+.like-icon:active .main-body {
+  fill: var(--accent-color);
+  transition: fill 0.3s linear 0.06s;
+}
+
+.like-icon.is-liked .core {
+  fill: var(--accent-color);
+  transition: fill 0.3s linear 0s;
+}
+
+.like-icon.is-liked .main-body {
+  fill: var(--accent-color);
+  transition: fill 0.3s linear 0.06s;
+}
+
+.like-icon.is-liked .contour {
+  fill: var(--accent-color);
+  transition: fill 0.3s linear 0.08s;
+}
+
+.like-icon.is-liked .heart {
+  animation: heart-beat 0.34s ease-in 0.1s 1;
+}
+
+.like-icon.is-liked .sparks {
+  animation: sparks-glow 0.34s ease-in 0.3s 1;
+}
+
+@keyframes heart-beat {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.22);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes sparks-glow {
+  0% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}

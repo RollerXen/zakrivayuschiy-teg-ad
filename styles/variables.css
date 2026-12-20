@@ -1,0 +1,40 @@
+/* Переменные оформления страницы */
+
+:root {
+  --font-copy: 'Inter', sans-serif;
+  --font-pixel: 'PressStart2P', monospace;
+  --weight-copy: 400;
+  --weight-heading: 785;
+
+  --paper-background:
+    repeating-linear-gradient(
+      90deg,
+      #d5d5d5 0 1px,
+      transparent 1px 5px
+    ),
+    repeating-linear-gradient(
+      180deg,
+      #d5d5d5 0 1px,
+      transparent 1px 5px
+    ),
+    linear-gradient(
+      180deg,
+      #ececec 0%,
+      #202020 100%
+    );
+
+  --sheet-color: #ffffff;
+  --ink-color: #000000;
+  --outline-color: #000000;
+  --accent-color: #e60023;
+  --ring-color: #0057ff;
+
+  --tag-fill: #ffffff;
+  --tag-edge: #000000;
+
+  --button-fill: #ffffff;
+  --button-hover-fill: #000000;
+  --button-label: #ffffff;
+
+  --column-width: clamp(320px, 100%, 700px);
+}
